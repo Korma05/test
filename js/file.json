@@ -1,0 +1,11 @@
+{
+  "String": "Ahmed",
+  "Number": 55,
+  "Object": {
+    "Algeria": "Alg",
+    "USA": "florida"
+  },
+  "Array": ["USA", "Alg", "Morocco"],
+  "boluen Value": "True",
+  "null": null
+}
